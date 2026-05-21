@@ -1,0 +1,59 @@
+{
+    "tiles": {
+        "water_river_01": {
+            "terrainType": "water",
+            "walkSpeedMultiplier": 0.9,
+            "isTraversable": true,
+            "soundEffect": "footstep_water"
+        },
+        "water_river_02": {
+            "terrainType": "water",
+            "isTraversable": false,
+            "conditionalTraversable": true,
+            "requiredItem": "boat",
+            "soundEffect": "environment_water_river"
+        },
+        "water_ocean_01": {
+            "terrainType": "water",
+            "isTraversable": false,
+            "conditionalTraversable": true,
+            "requiredItem": "boat",
+            "soundEffect": "environment_water_ocean"
+        },
+        "water_ocean_02": {
+            "terrainType": "water",
+            "isTraversable": false,
+            "soundEffect": "environment_water_deep_ocean"
+        },
+        "grass_meadow_01": {
+            "terrainType": "grass",
+            "walkSpeedMultiplier": 1.0,
+            "isTraversable": true,
+            "soundEffect": "footstep_grass"
+        },
+        "mud_path_01": {
+            "terrainType": "mud",
+            "walkSpeedMultiplier": 0.65,
+            "isTraversable": true,
+            "soundEffect": "footstep_mud"
+        },
+        "stone_wall_01": {
+            "terrainType": "stone",
+            "isTraversable": false,
+            "soundEffect": "bump_stone"
+        },
+        "bridge_wood_01": {
+            "terrainType": "bridge",
+            "walkSpeedMultiplier": 1.0,
+            "isTraversable": true,
+            "soundEffect": "footstep_wood"
+        },
+        "lava_01": {
+            "terrainType": "lava",
+            "isTraversable": false,
+            "damagePerSecond": 20,
+            "soundEffect": "environment_lava_bubble"
+        }
+    }
+}
+

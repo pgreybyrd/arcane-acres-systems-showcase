@@ -1,0 +1,274 @@
+﻿{
+    "Spells": [
+        {
+            "Scope": "AreaOfEffect",
+            "Elements": [
+                {
+                    "Element": "Air",
+                    "SpellTypes": [
+                        {
+                            "Type": "Damage",
+                            "Spells": [
+                                {
+                                    "ClassName": "WhirlwindSlash",
+                                    "Name": "Whirlwind Slash",
+                                    "Description": "Summons a fierce tornado at the targeted location, dealing damage and tossing enemies around within its grasp.",
+                                    "ManaCost": 25,
+                                    "CooldownTime": 5.0,
+                                    "Damage": 10,
+                                    "CastingTime": 5.5,
+                                    "AnimationPath": "spells/whirlwind.png",
+                                    "Columns": 1,
+                                    "Rows": 1
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Healing",
+                            "Spells": [
+                                {
+                                    "ClassName": "BreathOfLife",
+                                    "Name": "Breath of Life",
+                                    "ManaCost": 20,
+                                    "CooldownTime": 6.0,
+                                    "AnimationKey": "breathOfLife",
+                                    "Description": "A revitalizing wind sweeps through allies, closing wounds and restoring health over time within its soothing breeze."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Enchantment",
+                            "Spells": [
+                                {
+                                    "ClassName": "GaleForce",
+                                    "Name": "Gale Force",
+                                    "ManaCost": 18,
+                                    "CooldownTime": 4.5,
+                                    "AnimationKey": "galeForce",
+                                    "Description": "Enhances the agility and movement speed of allies, allowing them to evade attacks with ease while within the storm's embrace."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Protection",
+                            "Spells": [
+                                {
+                                    "ClassName": "WindWall",
+                                    "Name": "Wind Wall",
+                                    "ManaCost": 22,
+                                    "CooldownTime": 7.0,
+                                    "AnimationKey": "windWall",
+                                    "Description": "Erects a barrier of turbulent wind that deflects projectiles and slows enemies attempting to pass through."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Transfiguration",
+                            "Spells": [
+                                {
+                                    "ClassName": "MistShroud",
+                                    "Name": "Mist Shroud",
+                                    "ManaCost": 30,
+                                    "CooldownTime": 8.0,
+                                    "AnimationKey": "mistShroud",
+                                    "Description": "Condenses the air into a thick, obscuring mist, reducing enemy visibility and accuracy within the area."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Utility",
+                            "Spells": [
+                                {
+                                    "ClassName": "ScentlessTrail",
+                                    "Name": "Scentless Trail",
+                                    "ManaCost": 12,
+                                    "CooldownTime": 2.0,
+                                    "AnimationKey": "scentlessTrail",
+                                    "Description": "Removes all scents in the area, making it impossible for enemies to track or detect allies by smell."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Scope": "SingleTarget",
+            "Elements": [
+                {
+                    "Element": "Air",
+                    "SpellTypes": [
+                        {
+                            "Type": "Damage",
+                            "Spells": [
+                                {
+                                    "ClassName": "PiercingGale",
+                                    "Name": "Piercing Gale",
+                                    "Description": "Summons a focused blast of wind sharp enough to cut through armor, striking a single enemy with precision.",
+                                    "ManaCost": 10,
+                                    "CastingTime": 5.5,
+                                    "CooldownTime": 1.2,
+                                    "Damage": 10,
+                                    "AnimationPath": ""
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Healing",
+                            "Spells": [
+                                {
+                                    "ClassName": "BreathOfVitality",
+                                    "Name": "Breath of Vitality",
+                                    "ManaCost": 9,
+                                    "CooldownTime": 2.5,
+                                    "AnimationKey": "breathOfVitality",
+                                    "Description": "A revitalizing breeze that instantly heals a single ally, filling them with a breath of life."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Enchantment",
+                            "Spells": [
+                                {
+                                    "ClassName": "Zephyr'sGrace",
+                                    "Name": "Zephyr's Grace",
+                                    "ManaCost": 12,
+                                    "CooldownTime": 3.0,
+                                    "AnimationKey": "zephyrsGrace",
+                                    "Description": "Blesses an ally with the swiftness of the wind, enhancing movement speed and agility for a short duration."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Protection",
+                            "Spells": [
+                                {
+                                    "ClassName": "Windshield",
+                                    "Name": "Windshield",
+                                    "ManaCost": 14,
+                                    "CooldownTime": 4.0,
+                                    "AnimationKey": "windshield",
+                                    "Description": "Creates a barrier of swirling winds around an ally, deflecting projectiles and providing a chance to dodge melee attacks."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Transfiguration",
+                            "Spells": [
+                                {
+                                    "ClassName": "Cloudform",
+                                    "Name": "Cloudform",
+                                    "ManaCost": 15,
+                                    "CooldownTime": 5.0,
+                                    "AnimationKey": "cloudform",
+                                    "Description": "Temporarily transforms an ally into cloud form, enabling them to float and pass through small gaps or obstacles."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Utility",
+                            "Spells": [
+                                {
+                                    "ClassName": "GustOfWind",
+                                    "Name": "Gust of Wind",
+                                    "ManaCost": 8,
+                                    "CooldownTime": 1.5,
+                                    "AnimationKey": "gustOfWind",
+                                    "Description": "Generates a sharp gust of wind to blow away obstructions, open paths, or disorient a single enemy, reducing their accuracy."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Scope": "Environmental",
+            "Elements": [
+                {
+                    "Element": "General",
+                    "SpellTypes": [
+                        {
+                            "Type": "Weather",
+                            "Spells": [
+                                {
+                                    "ClassName": "ChangeWeather",
+                                    "Name": "Change Weather",
+                                    "ManaCost": 30,
+                                    "CooldownTime": 10.0,
+                                    "AnimationKey": "changeWeather",
+                                    "Description": "Alters the current weather conditions to rain, enhancing water-based spells and affecting visibility."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Terraforming",
+                            "Spells": [
+                                {
+                                    "ClassName": "CreatePond",
+                                    "Name": "Create Pond",
+                                    "ManaCost": 20,
+                                    "CooldownTime": 8.0,
+                                    "AnimationKey": "createPond",
+                                    "Description": "Conjures a small pond, adding beauty and a water source for plants and animals."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Growth & Harvest",
+                            "Spells": [
+                                {
+                                    "ClassName": "BountifulHarvest",
+                                    "Name": "Bountiful Harvest",
+                                    "ManaCost": 15,
+                                    "CooldownTime": 7.0,
+                                    "AnimationKey": "bountifulHarvest",
+                                    "Description": "Accelerates the growth of crops, ensuring a bountiful yield."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Constructive Magic",
+                            "Spells": [
+                                {
+                                    "ClassName": "LivingLoom",
+                                    "Name": "Living Loom",
+                                    "ManaCost": 25,
+                                    "CooldownTime": 12.0,
+                                    "AnimationKey": "livingLoom",
+                                    "Description": "Grows a functional piece of living furniture from the ground, usable until it naturally decays."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Aesthetic/Decorative",
+                            "Spells": [
+                                {
+                                    "ClassName": "GleamingCanopy",
+                                    "Name": "Gleaming Canopy",
+                                    "ManaCost": 10,
+                                    "CooldownTime": 5.0,
+                                    "AnimationKey": "gleamingCanopy",
+                                    "Description": "Creates a radiant canopy of light, transforming the area into a nighttime wonderland."
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Whimsical Effects",
+                            "Spells": [
+                                {
+                                    "ClassName": "MerryJig",
+                                    "Name": "Merry Jig",
+                                    "ManaCost": 8,
+                                    "CooldownTime": 2.0,
+                                    "AnimationKey": "merryJig",
+                                    "Description": "Induces uncontrollable dancing in the target, spreading joy and laughter."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
