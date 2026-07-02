@@ -1,10 +1,10 @@
 # Arcane Acres Systems Showcase
 
-Selected C# game engine systems and architecture samples from my solo-developed farming and magic RPG.
+Selected C# game engine systems and architecture samples from my independent farming and magic RPG.
 
-Arcane Acres is an in-progress solo-developed game built around magical tile interaction, data-driven content, and modular software architecture. This repository does not contain the full game. It is a curated public showcase of isolated systems and architecture patterns.
+Arcane Acres is an in-progress solo-developed game built around magical tile interaction, data-driven content, and modular software architecture. This repository does not contain the full game; instead, it is a curated public showcase of selected systems and architecture patterns.
 
-Every system shown here was designed and implemented as part of a solo-developed engine built on MonoGame.
+Every system shown here was designed and implemented as part of a custom game engine built on MonoGame.
 
 ## Engineering Highlights
 
